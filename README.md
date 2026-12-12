@@ -53,7 +53,7 @@ https://youtube.com/@georainbolt
 | [Radaris](https://radaris.com/) | People, address, and background search |
 | [ThatsThem](https://thatsthem.com/) | Reverse lookup by name, email, phone, IP |
 | [IDCrawl](https://www.idcrawl.com) | People search across social media and web |
-| [UserSearch](https://usersearch.org/) | Username search across multiple platforms |
+| [UserSearch](https://usersearch.com/) | Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid. |
 | [CyberBackgroundChecks](https://www.cyberbackgroundchecks.com) | Free background check and people finder |
 | [City-Data](https://www.city-data.com/) | Neighborhood statistics and public records |
 | [USA Official](https://usa-official.com/) | US government records aggregator |
